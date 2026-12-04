@@ -1,0 +1,4 @@
+Fri Dec  4 21:11:10 KST 2026
+변경 전 : -rw-r--r--
+chmod 500 private.sh
+-r-x------ 1 kamharam kamharam 29 Dec  4 21:09 private.sh
